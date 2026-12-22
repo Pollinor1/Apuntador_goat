@@ -1,0 +1,520 @@
+[
+ {
+  "ses": "EMPUJES",
+  "n": 1,
+  "ej": "Press inclinado (multipower)",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 2,
+  "ej": "Press plano o vertical",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 3,
+  "ej": "Press militar",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 4,
+  "ej": "Elevación lateral unilateral",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 5,
+  "ej": "Bíceps predicador",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 6,
+  "ej": "Aperturas de pecho sentado",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 7,
+  "ej": "Curl de bíceps banco 45º",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "EMPUJES",
+  "n": 8,
+  "ej": "Crunch abdominal",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TIRONES",
+  "n": 1,
+  "ej": "Jalón al pecho agarre neutro",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "TIRONES",
+  "n": 2,
+  "ej": "Remo T agarre prono / Prime recto",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TIRONES",
+  "n": 3,
+  "ej": "Remo alto u horizontal unilateral",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TIRONES",
+  "n": 4,
+  "ej": "Remo bajo",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "TIRONES",
+  "n": 5,
+  "ej": "Hombro posterior unilateral",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TIRONES",
+  "n": 6,
+  "ej": "Extensión de tríceps unilateral",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TIRONES",
+  "n": 7,
+  "ej": "Press francés",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 1,
+  "ej": "Aductores",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 2,
+  "ej": "Femoral sentado",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 3,
+  "ej": "Sentadilla Hack o Pendular",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 4,
+  "ej": "Prensa horizontal o inclinada",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 5,
+  "ej": "Hip thrust",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 6,
+  "ej": "Extensiones de cuádriceps",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA A",
+  "n": 7,
+  "ej": "Gemelo de pie",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 1,
+  "ej": "Press inclinado (maquina)",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 2,
+  "ej": "Jalón al pecho unilateral",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 3,
+  "ej": "Aperturas de pecho sentado",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 4,
+  "ej": "Remo Dorian agarre prono",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": true
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 5,
+  "ej": "Elevaciones laterales",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 6,
+  "ej": "Curl de bíceps alterno de pie",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 7,
+  "ej": "Extensión de tríceps agarre V",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "TORSO COMPLETO",
+  "n": 8,
+  "ej": "Crunch abdominal",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 1,
+  "ej": "Curl femoral tumbado",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 2,
+  "ej": "Peso muerto rumano",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 3,
+  "ej": "Hip thrust",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 4,
+  "ej": "Curl femoral unilateral de pie",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 5,
+  "ej": "Abducción de glúteo",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 6,
+  "ej": "Extensión de cuádriceps",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ },
+ {
+  "ses": "PIERNA B",
+  "n": 7,
+  "ej": "Gemelo en prensa de placas o de pie",
+  "det": "",
+  "series": 3,
+  "reps": [
+   "6-10",
+   "10-12",
+   "10-12"
+  ],
+  "notas": "",
+  "prime": false
+ }
+]

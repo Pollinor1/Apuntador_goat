@@ -1,0 +1,14 @@
+[Unit]
+Description=Pantalla de inicio del apuntador
+DefaultDependencies=no
+After=local-fs.target systemd-udevd.service
+Before=apuntador.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=@DIR@/device
+ExecStart=/usr/bin/python3 @DIR@/device/splash.py
+TimeoutStartSec=60
+
+[Install]
+WantedBy=multi-user.target

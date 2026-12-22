@@ -1,0 +1,17 @@
+{
+  "data_dir": "/home/pi/apuntador-datos",
+  "display": { "model": "epd2in13_V4", "rotate": 0, "full_every": 10 },
+  "buttons": { "up": 27, "down": 22, "ok": 13, "back": 19 },
+  "sync": {
+    "url": "PEGA-AQUI-LA-URL-DE-TU-APPS-SCRIPT-QUE-ACABA-EN-/exec",
+    "token": "PEGA-AQUI-LA-MISMA-CLAVE-QUE-PUSISTE-EN-EL-SCRIPT",
+    "auto": true,
+    "timeout": 90
+  },
+  "usb": { "enabled": true, "port": "/dev/ttyGS0" },
+  "rest_seconds": 120,
+  "rest_top_seconds": 180,
+  "kg_step": 2.5,
+  "idle_sleep_seconds": 120,
+  "auto_off_minutes": 0
+}

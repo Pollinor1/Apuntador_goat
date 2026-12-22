@@ -1,0 +1,17 @@
+[Unit]
+Description=Apuntador de entrenamientos
+After=local-fs.target apuntador-splash.service
+
+[Service]
+Type=simple
+WorkingDirectory=@DIR@/device
+# el ahorro de batería apaga el WiFi; si el programa arranca o se para, el WiFi se vuelve a encender
+ExecStartPre=-/bin/sh -c 'rfkill unblock wifi'
+ExecStart=/usr/bin/python3 -u @DIR@/device/app.py --config @DIR@/device/config.json
+ExecStopPost=-/bin/sh -c 'rfkill unblock wifi'
+Restart=always
+RestartSec=3
+# root: necesita poner la hora, apagar y usar SPI/GPIO
+
+[Install]
+WantedBy=multi-user.target

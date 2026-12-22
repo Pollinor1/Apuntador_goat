@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# Datos personales y claves: nunca se suben
+config.json
+pc_config.json
+*.db
+*.db-*
+datos*/
+sim_data/
+docs/capturas*/
+*.csv
+.env
+*.pem
+*.key

@@ -1,0 +1,11 @@
+[Unit]
+Description=Desactivar ahorro de energía del WiFi (la Zero W se cae menos)
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c '/sbin/iw dev wlan0 set power_save off || true'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
