@@ -34,12 +34,13 @@ class Sheet {
 }
 class SS { constructor() { this.sheets = {}; } getSheetByName(n) { return this.sheets[n]; } getSpreadsheetTimeZone() { return TZ; } }
 function load(files) {
-  const store = { E: new SS(), S: new SS() };
+  const libro = new SS();               // la plantilla: todas las pestañas en una sola hoja
+  const store = { E: libro, S: libro };
   const props = { TOKEN: 'secreto' };
   const ctx = {
     console, Date, JSON, Number, String, Object, isNaN, Math, RegExp, Array,
     Utilities,
-    SpreadsheetApp: { openById: id => id.endsWith('ENTRENOS') ? store.E : store.S },
+    SpreadsheetApp: { openById: () => libro },
     PropertiesService: { getScriptProperties: () => ({ getProperty: k => props[k] }) },
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     ContentService: { MimeType: { JSON: 'json' }, createTextOutput: s => ({ s, setMimeType() { return this; } }) },

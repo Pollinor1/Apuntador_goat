@@ -2,23 +2,38 @@
 
 Sigue las partes en orden.
 
-## A · Las hojas de Google
+## A · La hoja de Google
 
-El script espera dos hojas de cálculo con estas pestañas y columnas:
+1. Descarga **[Plantilla_Apuntador.xlsx](../plantilla/Plantilla_Apuntador.xlsx)** (botón de descarga, arriba a la derecha).
+2. Súbela a tu [Google Drive](https://drive.google.com) y ábrela.
+3. **Archivo → Guardar como hoja de cálculo de Google.** Se crea una copia: usa esa y borra el `.xlsx`.
+4. En la pestaña `INICIO`, pon el lunes en que empiezas (celda amarilla).
+5. En la pestaña `PLAN`, cambia los ejercicios de ejemplo por los tuyos.
+6. Copia el ID de la hoja. Es el texto largo de la dirección, entre `/d/` y `/edit`.
 
-| Hoja | Pestaña | Datos desde | Columnas |
-|---|---|---|---|
-| Entrenos | `PLAN` | fila 4 | A sesión, B n.º, C ejercicio, D detalle, E series, F-H reps de cada serie, I nota (`RIR 2`), J Prime (`Sí`) |
-| Entrenos | `REGISTRO` | fila 4 | A fecha, B sesión, C ejercicio, D serie, E kg, F reps, G RIR, H nota |
-| Seguimiento | `INICIO` | celda C8 | Fecha en que empieza el seguimiento (lunes) |
-| Seguimiento | `REGISTRO DIARIO` | fila 4 | A semana, B fecha, D tipo, E entreno, F peso, G pasos, I cardio, J agua, K-M sensaciones, N comida libre, O suplementos, P notas |
-| Seguimiento | `REVISIÓN SEMANAL` | fila 4 | A semana, B del, C al, D-Q cálculos, R fotos, S reporte, T sensaciones, U ajustes |
+> [!IMPORTANT]
+> No cambies el nombre de las pestañas ni el orden de las columnas. El script las busca por su posición.
+
+<details>
+<summary><b>Qué hay en cada pestaña</b></summary>
+
+| Pestaña | Quién la rellena | Columnas |
+|:--|:--|:--|
+| `INICIO` | **Tú** | C8: el lunes en que empiezas |
+| `PLAN` | **Tú** | A sesión, B n.º, C ejercicio, D detalle, E series, F-H reps de cada serie, I nota (`RIR 1-2`), J Prime (`Sí`) |
+| `REGISTRO` | El apuntador | A fecha, B sesión, C ejercicio, D serie, E kg, F reps, G RIR, H nota |
+| `REGISTRO DIARIO` | El apuntador | D tipo, E entreno, F peso, G pasos, I cardio, J agua, K-M sensaciones, N comida libre, O suplementos, P notas |
+| `REVISIÓN SEMANAL` | El apuntador | R fotos, S reporte, T sensaciones, U ajustes |
+
+Las columnas grises son cálculos. Los datos empiezan en la fila 4.
+
+</details>
 
 ## B · El puente (Apps Script)
 
 1. Entra en <https://script.google.com> → **Nuevo proyecto** → llámalo `Apuntador`.
-2. Borra lo que haya y pega `apps_script/Code.gs`.
-3. Arriba del todo pon los ID de tus dos hojas. El ID es el texto largo de la dirección, entre `/d/` y `/edit`.
+2. Borra lo que haya y pega **[Code.gs](../apps_script/Code.gs)**.
+3. En `SHEET_ENTRENO`, arriba del todo, pon el ID de tu hoja.
 4. ⚙ **Configuración del proyecto** → **Propiedades del script** → **Añadir propiedad**. Nombre `TOKEN`, valor una clave larga inventada por ti.
 5. **Implementar → Nueva implementación → Aplicación web**. Ejecutar como **Yo**, acceso **Cualquier persona**. Acepta los permisos.
 6. Copia la URL que acaba en `/exec` y ábrela en el navegador. Debe salir `{"ok":true,...}`.

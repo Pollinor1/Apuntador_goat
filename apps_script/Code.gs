@@ -1,24 +1,22 @@
 /*******************************************************************
- * APUNTADOR · puente entre la Raspberry y tus hojas de Google
+ * APUNTADOR · puente entre el aparato (o la 3DS) y tu hoja de Google
  *
- * Es un proyecto de Apps Script APARTE (no toca ENTRENA ni el de
- * Seguimiento): el móvil sigue funcionando exactamente igual. Este
- * script solo lee y escribe en las mismas hojas, con el mismo
- * formato que usan tus apps del móvil.
+ * Lee y escribe en la hoja hecha con plantilla/Plantilla_Apuntador.xlsx.
+ * No cambies el nombre de las pestañas ni el orden de las columnas.
  *
  * Acciones (POST JSON, siempre con la clave "k"):
  *   ping  → comprueba conexión y clave
  *   pull  → plan, historial de series, registro diario, semanas
- *   push  → guarda lo que la Raspberry tiene pendiente
+ *   push  → guarda lo que el aparato tiene pendiente
  *
  * Despliegue: script.google.com → Nuevo proyecto → pegar este archivo →
  * Implementar → Aplicación web → Ejecutar como: yo · Acceso: cualquier
  * persona → copiar la URL que acaba en /exec.
- * La clave (TOKEN) se guarda en Propiedades del script (ver README).
+ * La clave (TOKEN) se guarda en Propiedades del script (ver docs/INSTALAR.md).
  *******************************************************************/
 
-const SHEET_ENTRENO = 'PEGA-AQUI-EL-ID-DE-TU-HOJA-DE-ENTRENOS';
-const SHEET_SEGUIM  = 'PEGA-AQUI-EL-ID-DE-TU-HOJA-DE-SEGUIMIENTO';
+const SHEET_ENTRENO = 'PEGA-AQUI-EL-ID-DE-TU-HOJA';
+const SHEET_SEGUIM  = SHEET_ENTRENO;      // la plantilla lo lleva todo junto; si separas el seguimiento, pon aquí su ID
 
 const REG_FILA0 = 4;          // primera fila de datos de REGISTRO
 const DIA_FILA0 = 4;          // primera fila de datos de REGISTRO DIARIO / REVISIÓN SEMANAL

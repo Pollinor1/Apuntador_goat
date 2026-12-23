@@ -139,6 +139,9 @@ Cada ejercicio puede tener su propio reparto en `SPLITS`, dentro de `device/prim
 
 ## <img src="docs/img/n6.png" width="26" align="top" alt=""> Instalación
 
+> [!TIP]
+> **Incluye la hoja lista para usar:** [Plantilla_Apuntador.xlsx](plantilla/Plantilla_Apuntador.xlsx). Súbela a tu Google Drive, conviértela en hoja de Google y rellena tu plan. Pasos en **[INSTALAR.md](docs/INSTALAR.md)**.
+
 En una Raspberry Pi OS con SSH activado:
 
 ```bash
@@ -150,7 +153,7 @@ nano device/config.json      # URL del Apps Script, clave y modelo de pantalla
 sudo reboot
 ```
 
-El instalador activa SPI, I²C y el puerto serie por USB, y crea los servicios de `systemd`. La parte de Google está en **[INSTALAR.md](docs/INSTALAR.md)**.
+El instalador activa SPI, I²C y el puerto serie por USB, y crea los servicios de `systemd`. La guía completa está en **[INSTALAR.md](docs/INSTALAR.md)**.
 
 > [!IMPORTANT]
 > La URL y la clave van **solo** en `device/config.json`. `.gitignore` impide que se suban aquí.
@@ -165,6 +168,7 @@ El instalador activa SPI, I²C y el puerto serie por USB, y crea los servicios d
 | `device/sync.py`, `usblink.py`, `radio.py` | Sincronización, USB y WiFi |
 | `device/prime.py` | Reparto de discos |
 | `apps_script/Code.gs` | Puente con Google Sheets |
+| `plantilla/` | Hoja de ejemplo para Google Sheets |
 | `pc/pc_sync.py` | Puente por USB en el PC |
 
 Las pruebas corren sin hardware, con hojas, pantalla y botones simulados. Necesitan Node y Python con `pyserial` y `gpiozero`:
